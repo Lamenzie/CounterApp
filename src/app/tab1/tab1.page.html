@@ -26,4 +26,8 @@
       }
     </ion-list>
 
+    @for (counter of savedCounters; track counter.name){
+      <app-counter (saved)="onSave($event)" [name]="counter.name" [count]="counter.count"></app-counter>
+    }
+
 </ion-content>
