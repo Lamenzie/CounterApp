@@ -15,4 +15,15 @@
 
     <app-counter (saved)="onSave($event)" name="Test" [count]="999"></app-counter>
 
+    <ion-list>
+      @for (counter of savedCounters; track counter.name){
+      <ion-item>
+        <ion-label>
+          {{ counter.name }}&nbsp;
+          Počet: {{ counter.count  }}
+        </ion-label>
+      </ion-item>
+      }
+    </ion-list>
+
 </ion-content>
