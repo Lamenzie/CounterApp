@@ -13,16 +13,6 @@
     </ion-toolbar>
   </ion-header>
 
-  <div>
-    
-    
-    <h1>{{ count }}</h1>
-    <ion-button (click)="onIncrement()" expand="block" fill="solid" shape="round">
-      Increment
-    </ion-button>
+    <app-counter (saved)="onSave($event)" name="Test" [count]="999"></app-counter>
 
-     <ion-button (click)="onReset()" color="danger" expand="block" fill="solid" shape="round">
-      Reset
-    </ion-button>
-  </div>
 </ion-content>
